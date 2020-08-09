@@ -1,1 +1,1 @@
-Welcome to the worldwithoutadult wiki!
+このWikiには、『大人のいない世界』の注釈が集積される。
