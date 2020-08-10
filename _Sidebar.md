@@ -1,6 +1,5 @@
 <details>
-<summary>2042 - おれたちの国に大人はいない</summary>
-
+<summary>2042 おれたちの国に大人はいない</summary>
 
 [[ATフィールド]]
 
