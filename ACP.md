@@ -1,1 +1,1 @@
-Abnormality Contain Project. 異能力管理検査区分の現象あるいは個体。アブノーマリティに付せられるとして用いられる（例：[[ACP-001]])。
+Abnormality Contain Project. 異能力管理検査区分の現象あるいは個体。アブノーマリティに付せられる識別番号として用いられる（例：[[ACP-001]])。
