@@ -1,4 +1,18 @@
 <details>
+<summary>登場人物</summary>
+
+[[綿貫鉄兵]]
+
+[[山代千代]]
+
+[[藤原光]]
+
+[[荻原花奏]]
+
+</details>
+
+
+<details>
 <summary>2042 おれたちの国に大人はいない</summary>
 
 [[ATフィールド]]
